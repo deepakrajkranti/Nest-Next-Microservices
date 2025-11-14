@@ -1,0 +1,31 @@
+{
+  "title": "Signup Form",
+  "fields": [
+    {
+      "key": "fullName",
+      "label": "Full Name",
+      "type": "TEXT",
+      "required": true,
+      "default": ""
+    },
+    {
+      "key": "email",
+      "label": "Email",
+      "type": "TEXT",
+      "required": true,
+      "default": ""
+    },
+    {
+      "key": "gender",
+      "label": "Gender",
+      "type": "RADIO",
+      "required": true,
+      "options": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "default": "Male"
+    }
+  ]
+}

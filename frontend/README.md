@@ -1,0 +1,1 @@
+Next.js frontend (port 3000). Dynamic form based on public/schema.json. Use `npm install` and `npm run dev`.

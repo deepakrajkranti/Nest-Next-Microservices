@@ -1,0 +1,1 @@
+Order service (Nest.js). Runs on port 3002. It calls product-service to validate items.

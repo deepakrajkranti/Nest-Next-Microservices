@@ -1,0 +1,1 @@
+Product service (Nest.js). Run on port 3001. Use `npm install` and `npm run start:dev`.
